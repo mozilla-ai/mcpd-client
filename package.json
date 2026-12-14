@@ -31,6 +31,9 @@
   "author": "",
   "license": "Apache-2.0",
   "type": "commonjs",
+  "engines": {
+    "node": ">=22.15.0"
+  },
   "bugs": {
     "url": "https://github.com/mozilla-ai/mcpd-client/issues"
   },
